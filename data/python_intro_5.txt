@@ -1,0 +1,1 @@
+﻿Python is a popular high-level programming language widely used in AI, machine learning, web development, automation, and scientific computing. It has an extensive ecosystem of libraries such as NumPy, pandas, TensorFlow, and PyTorch.

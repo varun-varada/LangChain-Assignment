@@ -1,0 +1,1 @@
+﻿A neural network is a computational model inspired by the human brain. It consists of interconnected nodes called neurons. Neural networks learn through training, adjusting weights using optimization algorithms such as gradient descent.

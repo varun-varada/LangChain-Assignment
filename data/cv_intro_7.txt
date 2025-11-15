@@ -1,0 +1,1 @@
+﻿Computer Vision is a field of AI that enables systems to interpret and understand visual information from the world. Common tasks include image classification, object detection, segmentation, and tracking.

@@ -1,0 +1,1 @@
+﻿Machine learning is a subset of AI that enables systems to learn from data rather than being explicitly programmed. ML algorithms identify patterns in data and make predictions or decisions. Common types include supervised learning, unsupervised learning, and reinforcement learning.

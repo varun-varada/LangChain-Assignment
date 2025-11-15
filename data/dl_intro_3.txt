@@ -1,0 +1,1 @@
+﻿Deep learning is a specialized form of machine learning that uses neural networks with multiple layers. These models can automatically learn hierarchical feature representations and have achieved state-of-the-art performance in image recognition, speech processing, and natural language tasks.

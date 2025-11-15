@@ -1,0 +1,1 @@
+﻿Artificial intelligence (AI) is a field of computer science that focuses on building smart machines capable of performing tasks that typically require human intelligence. These tasks include learning, reasoning, problem-solving, perception, and natural language understanding. Modern AI techniques rely heavily on machine learning and deep learning.

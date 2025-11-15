@@ -1,0 +1,1 @@
+﻿Cloud computing provides on-demand access to computing resources over the internet. Service models include IaaS, PaaS, and SaaS. Cloud platforms such as AWS, Google Cloud, and Azure support scalable application deployment.

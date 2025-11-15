@@ -1,0 +1,1 @@
+﻿SQL stands for Structured Query Language and is used to manage and manipulate relational databases. Basic commands include SELECT, INSERT, UPDATE, and DELETE. SQL is essential for data retrieval and database management.
